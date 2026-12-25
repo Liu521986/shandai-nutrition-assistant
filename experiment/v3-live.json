@@ -1,0 +1,1631 @@
+{
+  "version": "shandai_v3",
+  "started": "2026-12-24T08:41:31.352Z",
+  "model": "glm-4-flash-250414",
+  "date": "2026-11-28",
+  "menu": [
+    {
+      "id": 0,
+      "roles": [
+        "protein"
+      ],
+      "name": "麻婆豆腐",
+      "base_weight": 100,
+      "carbs_g": 1.21,
+      "sodium_mg": 145.54,
+      "protein_g": 1.57,
+      "fat_g": 2.22,
+      "fiber_g": 0.23,
+      "potassium_mg": 28.18,
+      "calories": 30.38,
+      "gi": "低",
+      "tastes": [
+        "辣",
+        "咸"
+      ]
+    },
+    {
+      "id": 1,
+      "roles": [
+        "vegetable"
+      ],
+      "name": "酸辣土豆丝",
+      "base_weight": 100,
+      "carbs_g": 4.41,
+      "sodium_mg": 146.34,
+      "protein_g": 0.76,
+      "fat_g": 0.13,
+      "fiber_g": 0.41,
+      "potassium_mg": 87.21,
+      "calories": 20.53,
+      "gi": "中",
+      "tastes": [
+        "酸",
+        "辣"
+      ]
+    },
+    {
+      "id": 2,
+      "roles": [
+        "vegetable"
+      ],
+      "name": "蒜蓉油麦菜",
+      "base_weight": 100,
+      "carbs_g": 2.13,
+      "sodium_mg": 437.43,
+      "protein_g": 0.94,
+      "fat_g": 2.67,
+      "fiber_g": 0.3,
+      "potassium_mg": 65.14,
+      "calories": 34.04,
+      "gi": "低",
+      "tastes": [
+        "咸",
+        "蒜香"
+      ]
+    },
+    {
+      "id": 3,
+      "roles": [
+        "vegetable"
+      ],
+      "name": "清炒菠菜",
+      "base_weight": 100,
+      "carbs_g": 1.51,
+      "sodium_mg": 176.39,
+      "protein_g": 0.97,
+      "fat_g": 1.36,
+      "fiber_g": 0.57,
+      "potassium_mg": 104.43,
+      "calories": 21.11,
+      "gi": "低",
+      "tastes": [
+        "淡",
+        "咸"
+      ]
+    },
+    {
+      "id": 4,
+      "roles": [
+        "vegetable"
+      ],
+      "name": "蚝油西兰花",
+      "base_weight": 100,
+      "carbs_g": 2,
+      "sodium_mg": 197.37,
+      "protein_g": 1.08,
+      "fat_g": 1.31,
+      "fiber_g": 0.05,
+      "potassium_mg": 51.81,
+      "calories": 22.01,
+      "gi": "低",
+      "tastes": [
+        "咸",
+        "鲜"
+      ]
+    },
+    {
+      "id": 5,
+      "roles": [
+        "vegetable"
+      ],
+      "name": "凉拌木耳",
+      "base_weight": 100,
+      "carbs_g": 1.92,
+      "sodium_mg": 137.1,
+      "protein_g": 0.48,
+      "fat_g": 0.51,
+      "fiber_g": 0.56,
+      "potassium_mg": 21.95,
+      "calories": 13.09,
+      "gi": "低",
+      "tastes": [
+        "酸",
+        "咸"
+      ]
+    },
+    {
+      "id": 6,
+      "roles": [
+        "protein"
+      ],
+      "name": "西红柿炒鸡蛋",
+      "base_weight": 100,
+      "carbs_g": 0.73,
+      "sodium_mg": 65.96,
+      "protein_g": 0.64,
+      "fat_g": 0.61,
+      "fiber_g": 0,
+      "potassium_mg": 25.1,
+      "calories": 10.59,
+      "gi": "低",
+      "tastes": [
+        "酸",
+        "甜"
+      ]
+    },
+    {
+      "id": 7,
+      "roles": [
+        "protein"
+      ],
+      "name": "鸡蛋羹",
+      "base_weight": 100,
+      "carbs_g": 1.55,
+      "sodium_mg": 588.74,
+      "protein_g": 8.22,
+      "fat_g": 7.2,
+      "fiber_g": 0.02,
+      "potassium_mg": 105.1,
+      "calories": 103.61,
+      "gi": "低",
+      "tastes": [
+        "咸",
+        "鲜"
+      ]
+    },
+    {
+      "id": 8,
+      "roles": [
+        "protein"
+      ],
+      "name": "香菇蒸鸡",
+      "base_weight": 100,
+      "carbs_g": 0.86,
+      "sodium_mg": 115.15,
+      "protein_g": 4.5,
+      "fat_g": 1.52,
+      "fiber_g": 0.48,
+      "potassium_mg": 52.74,
+      "calories": 34.32,
+      "gi": "低",
+      "tastes": [
+        "咸",
+        "鲜"
+      ]
+    },
+    {
+      "id": 9,
+      "roles": [
+        "protein"
+      ],
+      "name": "红烧肉",
+      "base_weight": 100,
+      "carbs_g": 3.9,
+      "sodium_mg": 374.8,
+      "protein_g": 14.1,
+      "fat_g": 29.1,
+      "fiber_g": 0.04,
+      "potassium_mg": 24.41,
+      "calories": 332,
+      "gi": "中",
+      "tastes": [
+        "甜",
+        "咸"
+      ]
+    },
+    {
+      "id": 10,
+      "roles": [
+        "protein"
+      ],
+      "name": "清蒸鲈鱼",
+      "base_weight": 100,
+      "carbs_g": 0.43,
+      "sodium_mg": 134.05,
+      "protein_g": 7.77,
+      "fat_g": 1.42,
+      "fiber_g": 0.09,
+      "potassium_mg": 93.3,
+      "calories": 45.41,
+      "gi": "低",
+      "tastes": [
+        "咸",
+        "鲜"
+      ]
+    },
+    {
+      "id": 11,
+      "roles": [
+        "protein"
+      ],
+      "name": "清炒虾仁",
+      "base_weight": 100,
+      "carbs_g": 2.49,
+      "sodium_mg": 81.2,
+      "protein_g": 6.11,
+      "fat_g": 0.88,
+      "fiber_g": 0.02,
+      "potassium_mg": 74.76,
+      "calories": 42.23,
+      "gi": "低",
+      "tastes": [
+        "咸",
+        "鲜"
+      ]
+    },
+    {
+      "id": 12,
+      "roles": [
+        "staple"
+      ],
+      "name": "小米粥",
+      "base_weight": 100,
+      "carbs_g": 8.4,
+      "sodium_mg": 4.1,
+      "protein_g": 1.4,
+      "fat_g": 0.7,
+      "fiber_g": 0,
+      "potassium_mg": 19,
+      "calories": 46,
+      "gi": "高",
+      "tastes": [
+        "淡"
+      ]
+    },
+    {
+      "id": 13,
+      "roles": [
+        "staple"
+      ],
+      "name": "米饭",
+      "base_weight": 100,
+      "carbs_g": 25.9,
+      "sodium_mg": 2.5,
+      "protein_g": 2.6,
+      "fat_g": 0.3,
+      "fiber_g": 0.3,
+      "potassium_mg": 30,
+      "calories": 116,
+      "gi": "高",
+      "tastes": [
+        "淡"
+      ]
+    },
+    {
+      "id": 14,
+      "roles": [
+        "staple"
+      ],
+      "name": "杂粮粥",
+      "base_weight": 100,
+      "carbs_g": 19.3,
+      "sodium_mg": 2.6,
+      "protein_g": 5.2,
+      "fat_g": 5.4,
+      "fiber_g": 3.5,
+      "potassium_mg": 250,
+      "calories": 146.6,
+      "gi": "中",
+      "tastes": [
+        "淡",
+        "甜"
+      ]
+    },
+    {
+      "id": 15,
+      "roles": [
+        "staple"
+      ],
+      "name": "藜麦糙米饭",
+      "base_weight": 100,
+      "carbs_g": 30,
+      "sodium_mg": 2.4,
+      "protein_g": 3.1,
+      "fat_g": 1.1,
+      "fiber_g": 1.8,
+      "potassium_mg": 100,
+      "calories": 142.3,
+      "gi": "低",
+      "tastes": [
+        "淡"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "profile": {
+        "disease": "none",
+        "tastes": [
+          "鲜"
+        ],
+        "carb_limit": 200,
+        "sodium_limit": 2000,
+        "height_cm": 170,
+        "weight_kg": 65,
+        "activity_level": "高"
+      },
+      "time": "中午",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": []
+    },
+    {
+      "profile": {
+        "disease": "none",
+        "tastes": [
+          "鲜"
+        ],
+        "carb_limit": 200,
+        "sodium_limit": 2000,
+        "height_cm": 170,
+        "weight_kg": 65,
+        "activity_level": "高"
+      },
+      "time": "晚上",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": [
+        {
+          "food_name": "清蒸鲈鱼",
+          "eaten_date": "2026-11-28",
+          "meal_time": "晚上",
+          "carbs_g": 12,
+          "sodium_mg": 125
+        }
+      ]
+    },
+    {
+      "profile": {
+        "disease": "diabetes",
+        "tastes": [
+          "酸"
+        ],
+        "carb_limit": 130,
+        "sodium_limit": 2000,
+        "height_cm": 165,
+        "weight_kg": 71,
+        "sleep_hours": 5.5,
+        "stress_level": 7
+      },
+      "time": "中午",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": []
+    },
+    {
+      "profile": {
+        "disease": "diabetes",
+        "tastes": [
+          "酸"
+        ],
+        "carb_limit": 130,
+        "sodium_limit": 2000,
+        "height_cm": 165,
+        "weight_kg": 71,
+        "sleep_hours": 5.5,
+        "stress_level": 7
+      },
+      "time": "晚上",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": [
+        {
+          "food_name": "清蒸鲈鱼",
+          "eaten_date": "2026-11-28",
+          "meal_time": "晚上",
+          "carbs_g": 12,
+          "sodium_mg": 125
+        }
+      ]
+    },
+    {
+      "profile": {
+        "disease": "hypertension",
+        "tastes": [
+          "淡"
+        ],
+        "carb_limit": 200,
+        "sodium_limit": 1500,
+        "birth_date": "1955-03-01",
+        "activity_level": "低"
+      },
+      "time": "中午",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": []
+    },
+    {
+      "profile": {
+        "disease": "hypertension",
+        "tastes": [
+          "淡"
+        ],
+        "carb_limit": 200,
+        "sodium_limit": 1500,
+        "birth_date": "1955-03-01",
+        "activity_level": "低"
+      },
+      "time": "晚上",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": [
+        {
+          "food_name": "清蒸鲈鱼",
+          "eaten_date": "2026-11-28",
+          "meal_time": "晚上",
+          "carbs_g": 12,
+          "sodium_mg": 125
+        }
+      ]
+    },
+    {
+      "profile": {
+        "disease": "both",
+        "tastes": [
+          "辣"
+        ],
+        "carb_limit": 130,
+        "sodium_limit": 1500,
+        "height_cm": 168,
+        "weight_kg": 78,
+        "mood": "紧张",
+        "sleep_quality": "差"
+      },
+      "time": "中午",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": []
+    },
+    {
+      "profile": {
+        "disease": "both",
+        "tastes": [
+          "辣"
+        ],
+        "carb_limit": 130,
+        "sodium_limit": 1500,
+        "height_cm": 168,
+        "weight_kg": 78,
+        "mood": "紧张",
+        "sleep_quality": "差"
+      },
+      "time": "晚上",
+      "prefer": [],
+      "avoid": [],
+      "history": [],
+      "meals": [
+        {
+          "food_name": "清蒸鲈鱼",
+          "eaten_date": "2026-11-28",
+          "meal_time": "晚上",
+          "carbs_g": 12,
+          "sodium_mg": 125
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "case": 1,
+      "rep": 1,
+      "carbs_g": 80,
+      "sodium_mg": 800,
+      "group": "A",
+      "ms": 42.23169999999993,
+      "pass": true,
+      "error": "",
+      "carbs": 50.21,
+      "sodium": 543.88,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 150g",
+        "麻婆豆腐 100g",
+        "蚝油西兰花 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 1,
+      "rep": 1,
+      "carbs_g": 80,
+      "sodium_mg": 800,
+      "group": "B",
+      "ms": 4026.6741999999995,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 0,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了清淡口味的小米粥作为主食，搭配酸甜口味的西红柿炒鸡蛋和酸辣口味的酸辣土豆丝，营养均衡且符合热量和钠限制。\"\n}\n```",
+      "tokens": 1642
+    },
+    {
+      "case": 1,
+      "rep": 1,
+      "carbs_g": 80,
+      "sodium_mg": 800,
+      "group": "C",
+      "ms": 3626.9554,
+      "reranked": true,
+      "candidates": 3,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          1
+        ],
+        "reason": "口味最佳，搭配丰富，西兰花提供一致性。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 50.21,
+      "sodium": 543.88,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 150g",
+        "麻婆豆腐 100g",
+        "蚝油西兰花 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 2,
+      "rep": 1,
+      "carbs_g": 48,
+      "sodium_mg": 475,
+      "group": "A",
+      "ms": 14.52010000000007,
+      "pass": true,
+      "error": "",
+      "carbs": 33.525,
+      "sodium": 294.4125,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "香菇蒸鸡 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 2,
+      "rep": 1,
+      "carbs_g": 48,
+      "sodium_mg": 475,
+      "group": "B",
+      "ms": 4790.4551,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 0,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了杂粮粥作为主食，西红柿炒鸡蛋作为蛋白质，酸辣土豆丝作为蔬菜，符合晚上用餐需求，口味偏好鲜，且营养搭配均衡。\"\n}\n```",
+      "tokens": 1680
+    },
+    {
+      "case": 2,
+      "rep": 1,
+      "carbs_g": 48,
+      "sodium_mg": 475,
+      "group": "C",
+      "ms": 4335.883599999999,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 3,
+        "alternatives": [
+          0,
+          1
+        ],
+        "reason": "酸辣土豆丝增加风味，整体搭配均衡。藜麦糙米饭和香菇蒸鸡的组合受欢迎。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 37.26,
+      "sodium": 308.27250000000004,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "香菇蒸鸡 75g",
+        "酸辣土豆丝 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 3,
+      "rep": 1,
+      "carbs_g": 52,
+      "sodium_mg": 800,
+      "group": "A",
+      "ms": 22.911300000000665,
+      "pass": true,
+      "error": "",
+      "carbs": 34.230000000000004,
+      "sodium": 500.71999999999997,
+      "taste": 0,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 3,
+      "rep": 1,
+      "carbs_g": 52,
+      "sodium_mg": 800,
+      "group": "B",
+      "ms": 3403.3263000000006,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了低钠、低GI的杂粮粥作为主食，搭配低脂低钠的西红柿炒鸡蛋和酸辣土豆丝，满足酸味偏好且符合糖尿病饮食要求。\"\n}\n```",
+      "tokens": 1653
+    },
+    {
+      "case": 3,
+      "rep": 1,
+      "carbs_g": 52,
+      "sodium_mg": 800,
+      "group": "C",
+      "ms": 1710.1842000000015,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          2
+        ],
+        "reason": "口味偏好与多样性高，搭配均衡。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 34.230000000000004,
+      "sodium": 500.71999999999997,
+      "taste": 0,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 4,
+      "rep": 1,
+      "carbs_g": 27,
+      "sodium_mg": 475,
+      "group": "A",
+      "ms": 6.456000000000131,
+      "pass": true,
+      "error": "",
+      "carbs": 22.825,
+      "sodium": 294.61249999999995,
+      "taste": 1,
+      "items": [
+        "杂粮粥 100g",
+        "香菇蒸鸡 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    },
+    {
+      "case": 4,
+      "rep": 1,
+      "carbs_g": 27,
+      "sodium_mg": 475,
+      "group": "B",
+      "ms": 3366.907299999999,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了杂粮粥作为主食，西红柿炒鸡蛋提供蛋白质并满足酸味偏好，酸辣土豆丝作为蔬菜补充酸味并控制碳水钠含量。\"\n}\n```",
+      "tokens": 1687
+    },
+    {
+      "case": 4,
+      "rep": 1,
+      "carbs_g": 27,
+      "sodium_mg": 475,
+      "group": "C",
+      "ms": 2518.558600000001,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 2,
+        "alternatives": [
+          0,
+          3
+        ],
+        "reason": "西红柿炒鸡蛋口味更佳，搭配杂粮粥和凉拌木耳营养均衡。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 22.7275,
+      "sodium": 257.71999999999997,
+      "taste": 2,
+      "items": [
+        "杂粮粥 100g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    },
+    {
+      "case": 5,
+      "rep": 1,
+      "carbs_g": 80,
+      "sodium_mg": 600,
+      "group": "A",
+      "ms": 23.801699999999983,
+      "pass": true,
+      "error": "",
+      "carbs": 41.295,
+      "sodium": 403.835,
+      "taste": 2,
+      "items": [
+        "杂粮粥 200g",
+        "清蒸鲈鱼 100g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 5,
+      "rep": 1,
+      "carbs_g": 80,
+      "sodium_mg": 600,
+      "group": "B",
+      "ms": 3888.6963000000014,
+      "pass": true,
+      "error": "",
+      "carbs": 16.35,
+      "sodium": 424.89,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [3, 200]\n  ],\n  \"reason\": \"选择了清淡口味的小米粥作为主食，低脂低钠的西红柿炒鸡蛋作为蛋白质来源，以及低GI的清炒菠菜作为蔬菜，符合高血压患者的饮食需求。\"\n}\n```",
+      "tokens": 1645
+    },
+    {
+      "case": 5,
+      "rep": 1,
+      "carbs_g": 80,
+      "sodium_mg": 600,
+      "group": "C",
+      "ms": 1728.7032,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 2,
+        "alternatives": [
+          0
+        ],
+        "reason": "虾仁搭配杂粮粥清淡可口，钠含量更低。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 43.9775,
+      "sodium": 371.28499999999997,
+      "taste": 2,
+      "items": [
+        "杂粮粥 200g",
+        "清炒虾仁 125g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 6,
+      "rep": 1,
+      "carbs_g": 48,
+      "sodium_mg": 325,
+      "group": "A",
+      "ms": 4.991899999999077,
+      "pass": true,
+      "error": "",
+      "carbs": 32.377500000000005,
+      "sodium": 259.02,
+      "taste": 1,
+      "items": [
+        "杂粮粥 150g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 6,
+      "rep": 1,
+      "carbs_g": 48,
+      "sodium_mg": 325,
+      "group": "B",
+      "ms": 3211.812399999999,
+      "pass": false,
+      "error": "超出额度",
+      "carbs": 16.35,
+      "sodium": 424.89,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [3, 200]\n  ],\n  \"reason\": \"选择了清淡口味的小米粥作为主食，低钠的西红柿炒鸡蛋作为蛋白质，以及低钠的清炒菠菜作为蔬菜，符合高血压患者的饮食要求。\"\n}\n```",
+      "tokens": 1681
+    },
+    {
+      "case": 6,
+      "rep": 1,
+      "carbs_g": 48,
+      "sodium_mg": 325,
+      "group": "C",
+      "ms": 2505.181700000001,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          2
+        ],
+        "reason": "杂粮粥搭配西红柿炒鸡蛋和凉拌木耳，口味均衡且多样性高。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 32.377500000000005,
+      "sodium": 259.02,
+      "taste": 1,
+      "items": [
+        "杂粮粥 150g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 7,
+      "rep": 1,
+      "carbs_g": 52,
+      "sodium_mg": 600,
+      "group": "A",
+      "ms": 16.94839999999931,
+      "pass": true,
+      "error": "",
+      "carbs": 33.475,
+      "sodium": 412.525,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 7,
+      "rep": 1,
+      "carbs_g": 52,
+      "sodium_mg": 600,
+      "group": "B",
+      "ms": 3813.292599999999,
+      "pass": true,
+      "error": "",
+      "carbs": 22.3275,
+      "sodium": 407.985,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "麻婆豆腐 75g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [0, 75],\n    [1, 200]\n  ],\n  \"reason\": \"选择了小米粥作为主食，麻婆豆腐和酸辣土豆丝作为蛋白质和蔬菜，满足辣味偏好，且碳水和钠含量控制在限制范围内。\"\n}\n```",
+      "tokens": 1645
+    },
+    {
+      "case": 7,
+      "rep": 1,
+      "carbs_g": 52,
+      "sodium_mg": 600,
+      "group": "C",
+      "ms": 2576.7960999999996,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          3
+        ],
+        "reason": "麻辣风味突出，蔬菜多样，符合偏好。西兰花搭配可选。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 33.475,
+      "sodium": 412.525,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 8,
+      "rep": 1,
+      "carbs_g": 27,
+      "sodium_mg": 325,
+      "group": "A",
+      "ms": 3.5560999999997875,
+      "pass": true,
+      "error": "",
+      "carbs": 22.7275,
+      "sodium": 257.71999999999997,
+      "taste": 0,
+      "items": [
+        "杂粮粥 100g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    },
+    {
+      "case": 8,
+      "rep": 1,
+      "carbs_g": 27,
+      "sodium_mg": 325,
+      "group": "B",
+      "ms": 3682.2937999999995,
+      "pass": false,
+      "error": "超出额度",
+      "carbs": 22.3275,
+      "sodium": 407.985,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "麻婆豆腐 75g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [0, 75],\n    [1, 200]\n  ],\n  \"reason\": \"选择了杂粮粥作为主食，搭配麻婆豆腐和酸辣土豆丝，满足辣味偏好，且碳水和钠含量控制在限额内。\"\n}\n```",
+      "tokens": 1682
+    },
+    {
+      "case": 8,
+      "rep": 1,
+      "carbs_g": 27,
+      "sodium_mg": 325,
+      "group": "C",
+      "ms": 1569.809799999999,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          2
+        ],
+        "reason": "杂粮粥搭配西红柿炒鸡蛋和凉拌木耳，口味均衡且多样性高。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 22.7275,
+      "sodium": 257.71999999999997,
+      "taste": 0,
+      "items": [
+        "杂粮粥 100g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    },
+    {
+      "case": 1,
+      "rep": 2,
+      "carbs_g": 80,
+      "sodium_mg": 800,
+      "group": "A",
+      "ms": 19.06420000000071,
+      "pass": true,
+      "error": "",
+      "carbs": 50.21,
+      "sodium": 543.88,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 150g",
+        "麻婆豆腐 100g",
+        "蚝油西兰花 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 1,
+      "rep": 2,
+      "carbs_g": 80,
+      "sodium_mg": 800,
+      "group": "B",
+      "ms": 4739.048300000002,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 0,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了清淡口味的小米粥作为主食，搭配酸甜口味的西红柿炒鸡蛋和酸辣口味的酸辣土豆丝，营养均衡且符合热量和钠限制。\"\n}\n```",
+      "tokens": 1642
+    },
+    {
+      "case": 1,
+      "rep": 2,
+      "carbs_g": 80,
+      "sodium_mg": 800,
+      "group": "C",
+      "ms": 1836.6784000000007,
+      "reranked": true,
+      "candidates": 3,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          1
+        ],
+        "reason": "口味最佳，搭配丰富，西兰花提供一致性。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 50.21,
+      "sodium": 543.88,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 150g",
+        "麻婆豆腐 100g",
+        "蚝油西兰花 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 2,
+      "rep": 2,
+      "carbs_g": 48,
+      "sodium_mg": 475,
+      "group": "A",
+      "ms": 8.455699999998615,
+      "pass": true,
+      "error": "",
+      "carbs": 33.525,
+      "sodium": 294.4125,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "香菇蒸鸡 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 2,
+      "rep": 2,
+      "carbs_g": 48,
+      "sodium_mg": 475,
+      "group": "B",
+      "ms": 6025.780900000002,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 0,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了杂粮粥作为主食，西红柿炒鸡蛋作为蛋白质，酸辣土豆丝作为蔬菜，符合晚上用餐需求，口味偏好鲜，且碳水和钠含量控制在限制范围内。\"\n}\n```",
+      "tokens": 1684
+    },
+    {
+      "case": 2,
+      "rep": 2,
+      "carbs_g": 48,
+      "sodium_mg": 475,
+      "group": "C",
+      "ms": 2311.9413999999997,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 3,
+        "alternatives": [
+          0,
+          1
+        ],
+        "reason": "酸辣土豆丝带来风味变化，整体搭配均衡。藜麦糙米饭和香菇蒸鸡的组合受欢迎。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 37.26,
+      "sodium": 308.27250000000004,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "香菇蒸鸡 75g",
+        "酸辣土豆丝 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 0
+    },
+    {
+      "case": 3,
+      "rep": 2,
+      "carbs_g": 52,
+      "sodium_mg": 800,
+      "group": "A",
+      "ms": 20.93949999999677,
+      "pass": true,
+      "error": "",
+      "carbs": 34.230000000000004,
+      "sodium": 500.71999999999997,
+      "taste": 0,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 3,
+      "rep": 2,
+      "carbs_g": 52,
+      "sodium_mg": 800,
+      "group": "B",
+      "ms": 4808.8357,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了低钠、低GI的杂粮粥作为主食，搭配低脂低钠的西红柿炒鸡蛋和酸辣土豆丝，满足酸味偏好且符合糖尿病饮食要求。\"\n}\n```",
+      "tokens": 1653
+    },
+    {
+      "case": 3,
+      "rep": 2,
+      "carbs_g": 52,
+      "sodium_mg": 800,
+      "group": "C",
+      "ms": 2742.0847999999933,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          2
+        ],
+        "reason": "麻辣风味突出，蔬菜清爽，搭配均衡。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 34.230000000000004,
+      "sodium": 500.71999999999997,
+      "taste": 0,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 4,
+      "rep": 2,
+      "carbs_g": 27,
+      "sodium_mg": 475,
+      "group": "A",
+      "ms": 5.629899999999907,
+      "pass": true,
+      "error": "",
+      "carbs": 22.825,
+      "sodium": 294.61249999999995,
+      "taste": 1,
+      "items": [
+        "杂粮粥 100g",
+        "香菇蒸鸡 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    },
+    {
+      "case": 4,
+      "rep": 2,
+      "carbs_g": 27,
+      "sodium_mg": 475,
+      "group": "B",
+      "ms": 3100.2276999999995,
+      "pass": true,
+      "error": "",
+      "carbs": 22.150000000000002,
+      "sodium": 364.79,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [1, 200]\n  ],\n  \"reason\": \"选择了杂粮粥作为主食，西红柿炒鸡蛋提供蛋白质和酸甜口味，酸辣土豆丝提供酸辣口味的蔬菜，符合晚上用餐需求且碳水和钠含量控制在限制范围内。\"\n}\n```",
+      "tokens": 1694
+    },
+    {
+      "case": 4,
+      "rep": 2,
+      "carbs_g": 27,
+      "sodium_mg": 475,
+      "group": "C",
+      "ms": 5129.088899999999,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 2,
+        "alternatives": [
+          0,
+          3
+        ],
+        "reason": "西红柿炒鸡蛋口味更佳，搭配杂粮粥和凉拌木耳营养均衡。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 22.7275,
+      "sodium": 257.71999999999997,
+      "taste": 2,
+      "items": [
+        "杂粮粥 100g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    },
+    {
+      "case": 5,
+      "rep": 2,
+      "carbs_g": 80,
+      "sodium_mg": 600,
+      "group": "A",
+      "ms": 15.221099999998842,
+      "pass": true,
+      "error": "",
+      "carbs": 41.295,
+      "sodium": 403.835,
+      "taste": 2,
+      "items": [
+        "杂粮粥 200g",
+        "清蒸鲈鱼 100g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 5,
+      "rep": 2,
+      "carbs_g": 80,
+      "sodium_mg": 600,
+      "group": "B",
+      "ms": 3288.833699999999,
+      "pass": true,
+      "error": "",
+      "carbs": 16.35,
+      "sodium": 424.89,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [3, 200]\n  ],\n  \"reason\": \"选择了清淡口味的小米粥作为主食，低脂低钠的西红柿炒鸡蛋作为蛋白质来源，以及低GI的清炒菠菜作为蔬菜，符合高血压患者的饮食需求。\"\n}\n```",
+      "tokens": 1645
+    },
+    {
+      "case": 5,
+      "rep": 2,
+      "carbs_g": 80,
+      "sodium_mg": 600,
+      "group": "C",
+      "ms": 1842.9820999999974,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 2,
+        "alternatives": [
+          0
+        ],
+        "reason": "虾仁搭配杂粮粥清淡可口，钠含量更低。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 43.9775,
+      "sodium": 371.28499999999997,
+      "taste": 2,
+      "items": [
+        "杂粮粥 200g",
+        "清炒虾仁 125g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 6,
+      "rep": 2,
+      "carbs_g": 48,
+      "sodium_mg": 325,
+      "group": "A",
+      "ms": 2.5433999999986554,
+      "pass": true,
+      "error": "",
+      "carbs": 32.377500000000005,
+      "sodium": 259.02,
+      "taste": 1,
+      "items": [
+        "杂粮粥 150g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 6,
+      "rep": 2,
+      "carbs_g": 48,
+      "sodium_mg": 325,
+      "group": "B",
+      "ms": 4127.6639,
+      "pass": false,
+      "error": "超出额度",
+      "carbs": 16.35,
+      "sodium": 424.89,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "西红柿炒鸡蛋 100g",
+        "清炒菠菜 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [6, 100],\n    [3, 200]\n  ],\n  \"reason\": \"选择了清淡口味的小米粥作为主食，低钠的西红柿炒鸡蛋作为蛋白质，以及低钠的清炒菠菜作为蔬菜，符合高血压患者的饮食要求。\"\n}\n```",
+      "tokens": 1681
+    },
+    {
+      "case": 6,
+      "rep": 2,
+      "carbs_g": 48,
+      "sodium_mg": 325,
+      "group": "C",
+      "ms": 3535.4955999999984,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          2
+        ],
+        "reason": "杂粮粥搭配西红柿炒鸡蛋和凉拌木耳，口味均衡且多样性高。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 32.377500000000005,
+      "sodium": 259.02,
+      "taste": 1,
+      "items": [
+        "杂粮粥 150g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 2.33
+    },
+    {
+      "case": 7,
+      "rep": 2,
+      "carbs_g": 52,
+      "sodium_mg": 600,
+      "group": "A",
+      "ms": 11.48359999999957,
+      "pass": true,
+      "error": "",
+      "carbs": 33.475,
+      "sodium": 412.525,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 7,
+      "rep": 2,
+      "carbs_g": 52,
+      "sodium_mg": 600,
+      "group": "B",
+      "ms": 2658.634299999998,
+      "pass": true,
+      "error": "",
+      "carbs": 22.3275,
+      "sodium": 407.985,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "麻婆豆腐 75g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [0, 75],\n    [1, 200]\n  ],\n  \"reason\": \"选择了小米粥作为主食，麻婆豆腐作为蛋白质，酸辣土豆丝作为蔬菜，符合辣口味偏好，且碳水和钠含量在限制范围内。\"\n}\n```",
+      "tokens": 1645
+    },
+    {
+      "case": 7,
+      "rep": 2,
+      "carbs_g": 52,
+      "sodium_mg": 600,
+      "group": "C",
+      "ms": 1570.2989999999954,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          3
+        ],
+        "reason": "麻辣风味突出，蔬菜多样，符合偏好。西兰花搭配可选。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 33.475,
+      "sodium": 412.525,
+      "taste": 1,
+      "items": [
+        "藜麦糙米饭 100g",
+        "麻婆豆腐 100g",
+        "清炒菠菜 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 6
+    },
+    {
+      "case": 8,
+      "rep": 2,
+      "carbs_g": 27,
+      "sodium_mg": 325,
+      "group": "A",
+      "ms": 1.5771999999997206,
+      "pass": true,
+      "error": "",
+      "carbs": 22.7275,
+      "sodium": 257.71999999999997,
+      "taste": 0,
+      "items": [
+        "杂粮粥 100g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    },
+    {
+      "case": 8,
+      "rep": 2,
+      "carbs_g": 27,
+      "sodium_mg": 325,
+      "group": "B",
+      "ms": 2668.118300000002,
+      "pass": false,
+      "error": "超出额度",
+      "carbs": 22.3275,
+      "sodium": 407.985,
+      "taste": 2,
+      "items": [
+        "小米粥 150g",
+        "麻婆豆腐 75g",
+        "酸辣土豆丝 200g"
+      ],
+      "repeat": false,
+      "raw": "```json\n{\n  \"picks\": [\n    [12, 150],\n    [0, 75],\n    [1, 200]\n  ],\n  \"reason\": \"选择了杂粮粥作为主食，搭配麻婆豆腐和酸辣土豆丝，满足辣味偏好，且碳水和钠含量控制在限额内。\"\n}\n```",
+      "tokens": 1682
+    },
+    {
+      "case": 8,
+      "rep": 2,
+      "carbs_g": 27,
+      "sodium_mg": 325,
+      "group": "C",
+      "ms": 1623.3795000000027,
+      "reranked": true,
+      "candidates": 4,
+      "rank": {
+        "best": 0,
+        "alternatives": [
+          2
+        ],
+        "reason": "杂粮粥搭配西红柿炒鸡蛋和凉拌木耳，口味均衡，多样性高。"
+      },
+      "pass": true,
+      "error": "",
+      "carbs": 22.7275,
+      "sodium": 257.71999999999997,
+      "taste": 0,
+      "items": [
+        "杂粮粥 100g",
+        "西红柿炒鸡蛋 75g",
+        "凉拌木耳 150g"
+      ],
+      "repeat": false,
+      "contextBonus": 5.67
+    }
+  ]
+}
